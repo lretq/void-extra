@@ -1,6 +1,6 @@
 # Template file for 'veila'
 pkgname=veila
-version=0.3.0
+version=0.3.1
 revision=1
 build_style=cargo
 hostmakedepends="pkg-config"
@@ -11,7 +11,7 @@ maintainer="Vincent Schweiger <vincent.schweiger@icloud.com>"
 license="GPL-3.0-or-later"
 homepage="https://naurissteins.com/veila"
 distfiles="https://github.com/naurissteins/Veila/archive/refs/tags/${version}.tar.gz"
-checksum=52affd44260b4393b3f1c6b30d8382487efb114d0ec4a3a737ffd9e0f2b08f1a
+checksum=6286c5305febe3c8831e98a97f9182146a071555286c7375fd55d767d1013302
 
 # cargo install does not support workspaces
 # alternative: specify the wanted packages only
